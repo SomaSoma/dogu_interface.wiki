@@ -9,3 +9,5 @@
 * Recommend it write capitalized header name
 
 * Compatibility with WSGI 2.0 proposal
+
+* Compatibility with Websocket
